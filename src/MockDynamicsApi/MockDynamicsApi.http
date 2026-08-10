@@ -1,0 +1,6 @@
+@MockDynamicsApi_HostAddress = http://localhost:5136
+
+GET {{MockDynamicsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

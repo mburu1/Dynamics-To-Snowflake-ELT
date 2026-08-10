@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Extractor/Extractor.csproj" />
+    <Project Path="src/MockDynamicsApi/MockDynamicsApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Extractor.Tests/Extractor.Tests.csproj" />
+    <Project Path="tests/MockDynamicsApi.Tests/MockDynamicsApi.Tests.csproj" />
+  </Folder>
+</Solution>

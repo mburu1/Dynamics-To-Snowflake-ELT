@@ -1,0 +1,1 @@
+-- Placeholder: dimension table (SCD Type 2) for accounts. Implementation pending.

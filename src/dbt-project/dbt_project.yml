@@ -1,0 +1,23 @@
+name: 'dynamics_to_snowflake_elt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'dynamics_to_snowflake_elt'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  dynamics_to_snowflake_elt:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts

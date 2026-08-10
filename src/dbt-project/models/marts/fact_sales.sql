@@ -1,0 +1,1 @@
+-- Placeholder: fact table linking accounts to orders. Implementation pending.
